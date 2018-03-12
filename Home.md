@@ -2,7 +2,7 @@ Welcome to the Solve-Sudoku wiki!
 Note: Some of the material below is from AI course on Udaicty and from "Artificial Intelligence: A Modern Approach by Stuart Russell" 
 The code uses two of the basic components of AI search - Constraint propagation and Depth first search. 
 
-**Basic blocks used in the code**
+Basic blocks used in the code**
 
 Boxes: The individual squares at the intersection of rows and columns will be called boxes. These boxes will have labels 'A1', 'A2', ..., 'I9
 Units: The complete rows, columns, and 3x3 squares, will be called units. Thus, each unit is a set of 9 boxes, and there are 27 units in total
